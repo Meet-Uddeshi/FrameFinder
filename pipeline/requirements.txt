@@ -1,0 +1,33 @@
+# Core Dependencies
+numpy
+opencv-python-headless
+Pillow
+
+# GPU-Accelerated ML Libraries
+# Valid for CUDA 12.1
+--extra-index-url https://download.pytorch.org/whl/cu121
+torch
+torchvision
+torchaudio
+
+# VL Models
+open_clip_torch
+regex
+ftfy
+tqdm
+typing_extensions
+sympy
+huggingface_hub
+wcwidth
+transformers
+psycopg2-binary
+pgvector
+ultralytics 
+decord 
+timm 
+open_clip_torch 
+torchreid
+fastapi
+uvicorn
+python-dotenv
+sentencepiece

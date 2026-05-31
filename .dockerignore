@@ -1,0 +1,56 @@
+# Version Control
+.git
+.gitignore
+
+# Environment Variables
+.env
+.env.*
+*/.env
+*/.env.*
+
+# Dependencies
+node_modules/
+*/node_modules/
+.venv/
+*/.venv/
+__pycache__/
+*/__pycache__/
+
+# Build Artifacts
+dist/
+*/dist/
+build/
+*/build/
+coverage/
+*/coverage/
+
+# IDE & System
+.vscode
+.idea
+.DS_Store
+Thumbs.db
+
+# Project Infrastructure & Data
+infra/
+data/
+backend/storage/raw/*
+backend/storage/frames/*
+
+# Models & Weights
+weights/
+models/
+pipeline/app/models/
+
+# Logs
+*.log
+npm-debug.log
+logs/
+*/logs/
+
+# Temporary/Test Files
+*.mp4
+*.avi
+*.mov
+.cursorrules
+.agent
+.python-version

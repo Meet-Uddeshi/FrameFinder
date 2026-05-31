@@ -1,0 +1,18 @@
+--extra-index-url https://download.pytorch.org/whl/cu121
+
+torch
+torchvision
+transformers
+numpy
+opencv-python-headless
+huggingface_hub
+fastapi
+uvicorn
+python-dotenv
+psycopg2-binary
+pgvector
+pydantic-settings
+pydantic
+spacy
+pyspellchecker
+nltk
